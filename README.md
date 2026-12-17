@@ -23,27 +23,40 @@
 | Category | Skills |
 |---|---|
 | Programming | Java, Python, C++ |
-| Backend | Spring Boot, REST APIs |
-| Database | MySQL, SQL |
+| Backend | Spring Boot, Spring Data JPA, REST APIs |
+| Database | MySQL, SQL, H2 |
 | Frontend | HTML, CSS, JavaScript |
 | Testing | JUnit, Selenium, TestNG |
-| Tools | Git, GitHub, Maven, VS Code |
+| Tools | Git, GitHub, Maven, GitHub Actions, VS Code |
 | Fundamentals | DSA, OOP, DBMS, Operating Systems |
 
 ## 🚀 Featured Projects
 
+### Employee Management System
+
+Full-stack employee management application using Java 21, Spring Boot, Spring Data JPA, REST APIs, H2 and optional MySQL support.
+
+- Employee CRUD operations, search and department filtering.
+- Responsive employee management dashboard.
+- Input validation and global exception handling.
+- Passed 3 automated integration tests and 6 manual functional checks.
+- GitHub Actions workflow for automated testing.
+- Developed with AI assistance and verified through hands-on testing.
+
+[View Repository](https://github.com/qwweretwyufvkcvnj/employee-management-system)
+
 ### Personal Expense Tracker
+
 Personal finance management application using Java, Spring Boot, MySQL, HTML, CSS and JavaScript.
 
 [View Repository](https://github.com/qwweretwyufvkcvnj/personal-expense-tracker)
 
-### Employee Management System
-Java and Spring Boot application for employee management and REST API development.
-
 ### Credit Card Fraud Detection
+
 Machine learning project using Python, data preprocessing and Genetic Algorithms.
 
 ### Selenium Automation Testing
+
 Web application testing using Java, Selenium, TestNG and Maven.
 
 ## 🌍 Open Source
