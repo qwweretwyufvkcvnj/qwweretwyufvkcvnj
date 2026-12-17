@@ -1,16 +1,86 @@
-## Hi there 👋
+# Hi 👋, I'm Tarigopula Manikanteswara Reddy
 
-<!--
-**qwweretwyufvkcvnj/qwweretwyufvkcvnj** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Java Backend Developer | B.Tech CSE 2026 | Open Source Enthusiast
 
-Here are some ideas to get you started:
+## 👨‍💻 About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- B.Tech Computer Science and Engineering graduate from Chandigarh University.
+- Passionate about Java, Spring Boot and backend development.
+- Interested in building reliable REST APIs and database-driven applications.
+- Solved 150+ Data Structures and Algorithms problems on LeetCode.
+- Exploring open-source Java development and bug fixing.
+- Open to entry-level Software Engineer and Backend Developer opportunities.
+
+## 🛠️ Technical Skills
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
+
+| Category | Skills |
+|---|---|
+| Programming | Java, Python, C++ |
+| Backend | Spring Boot, REST APIs |
+| Database | MySQL, SQL |
+| Frontend | HTML, CSS, JavaScript |
+| Testing | JUnit, Selenium, TestNG |
+| Tools | Git, GitHub, Maven, VS Code |
+| Fundamentals | DSA, OOP, DBMS, Operating Systems |
+
+## 🚀 Featured Projects
+
+### Personal Expense Tracker
+Personal finance management application using Java, Spring Boot, MySQL, HTML, CSS and JavaScript.
+
+[View Repository](https://github.com/qwweretwyufvkcvnj/personal-expense-tracker)
+
+### Employee Management System
+Java and Spring Boot application for employee management and REST API development.
+
+### Credit Card Fraud Detection
+Machine learning project using Python, data preprocessing and Genetic Algorithms.
+
+### Selenium Automation Testing
+Web application testing using Java, Selenium, TestNG and Maven.
+
+## 🌍 Open Source
+
+Currently exploring bug fixes and contributions in:
+
+- [Checkstyle](https://github.com/checkstyle/checkstyle)
+- [ClickHouse Java](https://github.com/ClickHouse/clickhouse-java)
+- [Terra](https://github.com/PolyhedralDev/Terra)
+
+## 🎓 Virtual Job Simulations
+
+- Hewlett Packard Enterprise — Software Engineering
+- Deloitte Australia — Technology
+- Walmart USA — Advanced Software Engineering
+- Datacom — Software Development
+
+## 📚 Currently Learning
+
+- Advanced Spring Boot
+- Spring Security
+- Microservices
+- Automated testing
+- Clean code and software design
+
+## 💼 Open to Opportunities
+
+- Java Developer
+- Spring Boot Developer
+- Backend Developer
+- Associate Software Engineer
+- Graduate Engineer Trainee
+
+## 🤝 Connect With Me
+
+[GitHub Profile](https://github.com/qwweretwyufvkcvnj)
+
+---
+
+Always learning, building and improving through hands-on development.
