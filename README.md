@@ -1,6 +1,16 @@
+
 # Hi 👋, I'm Tarigopula Manikanteswara Reddy
 
 ### Java Backend Developer | Spring Boot | REST APIs | MySQL | B.Tech CSE '26 | Open Source Contributor
+
+<p align="center">
+  <a href="https://qwweretwyufvkcvnj.github.io/developer-portfolio/">
+    <img src="https://img.shields.io/badge/Visit_My_Portfolio-0284C7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit My Portfolio"/>
+  </a>
+  <a href="mailto:manikanteswara092@gmail.com">
+    <img src="https://img.shields.io/badge/Email_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Me"/>
+  </a>
+</p>
 
 ## 👨‍💻 About Me
 
@@ -51,6 +61,18 @@ Personal finance management application using Java, Spring Boot, MySQL, HTML, CS
 
 [View Repository](https://github.com/qwweretwyufvkcvnj/personal-expense-tracker)
 
+### Bank Management System
+
+Banking application designed to handle account creation, deposits, withdrawals and transaction management, with a focus on object-oriented programming and business logic.
+
+[View Repository](https://github.com/qwweretwyufvkcvnj/Bank-Management-System)
+
+### CommBank Server
+
+Software development project with source code and implementation details available on GitHub.
+
+[View Repository](https://github.com/qwweretwyufvkcvnj/CommBank-Server)
+
 ### Credit Card Fraud Detection
 
 Machine learning project using Python, data preprocessing and Genetic Algorithms.
@@ -59,6 +81,17 @@ Machine learning project using Python, data preprocessing and Genetic Algorithms
 
 Web application testing using Java, Selenium, TestNG and Maven.
 
+### Professional Developer Portfolio
+
+A responsive personal portfolio showcasing my technical skills, software development projects, virtual job simulations and professional achievements.
+
+- Built using HTML, CSS and JavaScript.
+- Responsive desktop and mobile layouts.
+- Integrated resume download and GitHub project links.
+- Deployed using GitHub Pages.
+
+[Live Portfolio](https://qwweretwyufvkcvnj.github.io/developer-portfolio/) | [View Source Code](https://github.com/qwweretwyufvkcvnj/developer-portfolio)
+
 ## 🌍 Open Source
 
 Currently exploring bug fixes and contributions in:
@@ -66,6 +99,7 @@ Currently exploring bug fixes and contributions in:
 - [Checkstyle](https://github.com/checkstyle/checkstyle)
 - [ClickHouse Java](https://github.com/ClickHouse/clickhouse-java)
 - [Terra](https://github.com/PolyhedralDev/Terra)
+- [JabRef](https://github.com/JabRef/jabref)
 
 ## 🎓 Virtual Job Simulations
 
@@ -92,7 +126,9 @@ Currently exploring bug fixes and contributions in:
 
 ## 🤝 Connect With Me
 
-[GitHub Profile](https://github.com/qwweretwyufvkcvnj)
+[![Portfolio](https://img.shields.io/badge/Portfolio-0284C7?style=for-the-badge&logo=googlechrome&logoColor=white)](https://qwweretwyufvkcvnj.github.io/developer-portfolio/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/qwweretwyufvkcvnj)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:manikanteswara092@gmail.com)
 
 ---
 
