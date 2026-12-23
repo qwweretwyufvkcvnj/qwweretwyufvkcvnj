@@ -1,6 +1,6 @@
 # Hi 👋, I'm Tarigopula Manikanteswara Reddy
 
-### Java Backend Developer | B.Tech CSE 2026 | Open Source Enthusiast
+### Java Backend Developer | Spring Boot | REST APIs | MySQL | B.Tech CSE '26 | Open Source Contributor
 
 ## 👨‍💻 About Me
 
